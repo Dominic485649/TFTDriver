@@ -1,0 +1,26 @@
+#include "{{ header_name }}"
+
+const tft_u16_t TFT_CODE {{ identifier }}_codepoints[{{ glyph_count }}] = {
+    {{ codepoints_text }}
+};
+
+const tft_glyph_t {{ identifier }}_glyphs[{{ glyph_count }}] = {
+{{ glyph_rows }}
+};
+
+const tft_u8_t TFT_CODE {{ identifier }}_bitmap[{{ bitmap_length }}] = {
+    {{ bitmap_text }}
+};
+
+const tft_font_t {{ identifier }} = {
+    "{{ symbol_name }}",
+    {{ pixel_size }}U,
+    {{ bits_per_pixel }}U,
+    0U,
+    0U,
+    {{ line_height }}U,
+    {{ glyph_count }}U,
+    {{ identifier }}_codepoints,
+    {{ identifier }}_glyphs,
+    {{ identifier }}_bitmap
+};

@@ -1,0 +1,8 @@
+{
+  "name": "mono1_demo",
+  "size": "128x64",
+  "resize_mode": "fit",
+  "format": "mono1",
+  "byte_order": "be",
+  "dither": "fs"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "gray4_demo",
+  "size": "128x128",
+  "resize_mode": "fit",
+  "format": "gray4",
+  "byte_order": "le",
+  "dither": "fs"
+}

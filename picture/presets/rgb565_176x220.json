@@ -1,0 +1,8 @@
+{
+  "name": "rgb565_176x220_demo",
+  "size": "176x220",
+  "resize_mode": "fit",
+  "format": "rgb565",
+  "byte_order": "le",
+  "dither": "none"
+}

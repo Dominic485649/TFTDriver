@@ -1,0 +1,16 @@
+#include "{{ header_name }}"
+
+const tft_u8_t TFT_CODE {{ identifier }}_data[{{ data_length }}] = {
+    {{ data_text }}
+};
+
+const tft_image_t {{ identifier }} = {
+    "{{ symbol_name }}",
+    {{ width }}U,
+    {{ height }}U,
+    {{ format_enum }},
+    {{ byte_order_enum }},
+    {{ has_transparent_key }},
+    0x{{ "%04X"|format(transparent_key) }}U,
+    {{ identifier }}_data
+};

@@ -1,0 +1,8 @@
+{
+  "name": "gray8_demo",
+  "size": "128x128",
+  "resize_mode": "fit",
+  "format": "gray8",
+  "byte_order": "le",
+  "dither": "none"
+}

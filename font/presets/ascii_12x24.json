@@ -1,0 +1,6 @@
+{
+  "name": "ascii_12x24",
+  "size": 24,
+  "bpp": 1,
+  "chars_file": "font/samples/chars_ascii.txt"
+}

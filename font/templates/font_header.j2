@@ -1,0 +1,11 @@
+#ifndef {{ guard }}
+#define {{ guard }}
+
+#include "tft_text.h"
+
+extern const tft_u16_t TFT_CODE {{ identifier }}_codepoints[{{ glyph_count }}];
+extern const tft_glyph_t {{ identifier }}_glyphs[{{ glyph_count }}];
+extern const tft_u8_t TFT_CODE {{ identifier }}_bitmap[{{ bitmap_length }}];
+extern const tft_font_t {{ identifier }};
+
+#endif

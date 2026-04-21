@@ -1,0 +1,4 @@
+#ifndef TFT_PANEL_TFT18_S6D0144_H
+#define TFT_PANEL_TFT18_S6D0144_H
+extern const tft_panel_profile_t tft_panel_tft18_s6d0144;
+#endif

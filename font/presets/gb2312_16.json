@@ -1,0 +1,6 @@
+{
+  "name": "gb2312_16_subset",
+  "size": 16,
+  "bpp": 1,
+  "chars_file": "font/samples/chars_demo_zh.txt"
+}

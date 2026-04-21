@@ -1,0 +1,9 @@
+{
+  "name": "unicode_subset_demo",
+  "size": 18,
+  "bpp": 4,
+  "unicode_ranges": [
+    "U+0020-007E",
+    "U+4E00-4E5F"
+  ]
+}

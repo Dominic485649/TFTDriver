@@ -1,0 +1,107 @@
+{
+  "version": 5,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 21,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "sdcc-base",
+      "hidden": true,
+      "generator": "Ninja",
+      "toolchainFile": "${sourceDir}/cmake/toolchain-sdcc.cmake",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "TFT_MEMORY_MODEL": "small",
+        "TFT_BOARD": "generic_51_parallel8",
+        "TFT_ORIENTATION": "portrait"
+      }
+    },
+    {
+      "name": "stc89c52-text-portrait",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC89C52",
+        "TFT_PANEL": "TFT20_ILI9225",
+        "TFT_EXAMPLE": "basic/text_portrait"
+      }
+    },
+    {
+      "name": "stc89c516rd-button-led",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC89C516RD",
+        "TFT_PANEL": "TFT24_ST7781R",
+        "TFT_EXAMPLE": "basic/button_led"
+      }
+    },
+    {
+      "name": "stc89c516rd-bmp-show",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC89C516RD",
+        "TFT_PANEL": "TFT24_ST7781R",
+        "TFT_EXAMPLE": "basic/bmp_show"
+      }
+    },
+    {
+      "name": "stc12c5a60s2-temp-monitor",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC12C5A60S2",
+        "TFT_PANEL": "TFT24_ST7781R",
+        "TFT_EXAMPLE": "app/temp_monitor"
+      }
+    },
+    {
+      "name": "stc12c5a60s2-adc-collector",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC12C5A60S2",
+        "TFT_PANEL": "TFT24_ST7781R",
+        "TFT_EXAMPLE": "app/adc_collector"
+      }
+    },
+    {
+      "name": "assets-only",
+      "inherits": "sdcc-base",
+      "cacheVariables": {
+        "TFT_MCU": "STC89C52",
+        "TFT_PANEL": "TFT20_ILI9225",
+        "TFT_EXAMPLE": "basic/text_portrait"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "stc89c52-text-portrait",
+      "configurePreset": "stc89c52-text-portrait"
+    },
+    {
+      "name": "stc89c516rd-button-led",
+      "configurePreset": "stc89c516rd-button-led"
+    },
+    {
+      "name": "stc89c516rd-bmp-show",
+      "configurePreset": "stc89c516rd-bmp-show"
+    },
+    {
+      "name": "stc12c5a60s2-temp-monitor",
+      "configurePreset": "stc12c5a60s2-temp-monitor"
+    },
+    {
+      "name": "stc12c5a60s2-adc-collector",
+      "configurePreset": "stc12c5a60s2-adc-collector"
+    },
+    {
+      "name": "assets-only",
+      "configurePreset": "assets-only",
+      "targets": [
+        "assets-only"
+      ]
+    }
+  ]
+}
+
